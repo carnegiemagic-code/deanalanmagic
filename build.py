@@ -561,6 +561,18 @@ def main():
                     loudoun.insert_after(new_li)
             else:
                 print("  ! Loudoun Cty Libraries not found", file=sys.stderr)
+            def li_after(anchor_text, names, replace=False):  # Dean, Dec 4 2026: home list edits
+                a = next((li for li in ec.find_all("li") if li.get_text(strip=True) == anchor_text), None)
+                if a is None:
+                    print("  ! list item not found:", anchor_text, file=sys.stderr)
+                    return
+                for name in reversed(names):
+                    a.insert_after(BeautifulSoup(f"<li>{name}</li>", "lxml").li)
+                if replace:
+                    a.decompose()
+            li_after("Minnieland", ["Learning Paths", "Merit Schools"], replace=True)  # Minnieland is now LLE Group
+            li_after("Academy Child Dev. (TN)", ["The Learning Zone (TN)"])
+            li_after("Virginia Beach, VA", ["Madison Cty, VA", "King George Cty, VA", "Culpeper Cty, VA"])
             list_columns(ec, "Daycares")
             move_after(ec, "daycarelist2025", "cols3")  # Dean: daycare logos graphic goes under the three lists
             photo_left(ec, "newseussbook")  # Dean: Who Is Dean Alan photo to the left of the text
