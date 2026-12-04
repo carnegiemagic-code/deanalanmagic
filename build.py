@@ -572,7 +572,7 @@ def main():
                     a.decompose()
             li_after("Minnieland", ["Learning Paths", "Merit Schools"], replace=True)  # Minnieland is now LLE Group
             li_after("Academy Child Dev. (TN)", ["The Learning Zone (TN)"])
-            li_after("Virginia Beach, VA", ["Madison Cty, VA", "King George Cty, VA", "Culpeper Cty, VA"])
+            li_after("Virginia Beach, VA", ["Madison Cty, VA", "King George Cty, VA", "Culpeper Cty, VA", "York Cty, VA", "Schools in Maryland", "Schools in North Carolina"])
             list_columns(ec, "Daycares")
             move_after(ec, "daycarelist2025", "cols3")  # Dean: daycare logos graphic goes under the three lists
             photo_left(ec, "newseussbook")  # Dean: Who Is Dean Alan photo to the left of the text
