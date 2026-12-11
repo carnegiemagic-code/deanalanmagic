@@ -248,7 +248,7 @@ WINTER_SECTION = """
 </ul>
 <p>The North Pole Magic Show and The Very Frozen Magic Show are available in <strong>December, the school holiday weeks, and in January.</strong></p>
 <p>The Wizards Workshop is offered during <strong>the two weeks school is out in December</strong>, and it is a favorite with after school programs. Virginia groups can also book it in January.</p>
-<p><img alt="The North Pole Magic Show, The Very Frozen Magic Show and The Wizards Workshop with Dean Alan the Magician" loading="lazy" src="img/winter-shows-2026-27.jpg"/></p>
+<div class="video-wrap"><video controls playsinline preload="metadata" poster="video/very-frozen-magic-show-poster.jpg" style="width:100%;height:auto;display:block" aria-label="The Very Frozen Magic Show with Dean Alan the Magician"><source src="video/very-frozen-magic-show.mp4" type="video/mp4"/></video></div>
 <p>But here’s the truth: <strong>Winter dates disappear FAST.</strong> Schools and libraries book these shows months in advance, and once the calendar fills… that’s it.</p>
 <p>If you want one of these seasonal shows, you must <strong>lock in your date now</strong>, waiting almost always means missing out.</p>
 <h2><strong>Ready to reserve your spot?</strong></h2>
@@ -257,7 +257,7 @@ WINTER_SECTION = """
 
 
 def winter_section(ec):
-    """Dean, Nov 20 2026: home page seasonal block becomes the 2026-27 winter shows, wide flyer image full width."""
+    """Dean, Nov 20 2026: home page seasonal block becomes the 2026-27 winter shows. Dec 11 2026: the three-show flyer image replaced by the Frosty/Frozen promo video (video/)."""
     h1 = next((h for h in ec.find_all("h1") if "Extremely Limited Availability" in h.get_text()), None)
     img = next((i for i in ec.find_all("img") if "fallmailing" in i.get("src", "")), None)
     if not h1 or not img:
