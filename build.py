@@ -243,8 +243,8 @@ WINTER_SECTION = """
 <p>Your students deserve a seasonal show they’ll <em>never forget</em>, and this winter, I’m offering <strong>The Very Frozen Magic Show</strong>.</p>
 <p>The Very Frozen Magic Show is available in <strong>December, the school holiday weeks, and in January.</strong></p>
 <div class="video-wrap"><video controls playsinline preload="metadata" poster="video/very-frozen-magic-show-poster.jpg" style="width:100%;height:auto;display:block" aria-label="The Very Frozen Magic Show with Dean Alan the Magician"><source src="video/very-frozen-magic-show.mp4" type="video/mp4"/></video></div>
-<p>But here’s the truth: <strong>Winter dates disappear FAST.</strong> Schools and libraries book these shows months in advance, and once the calendar fills… that’s it.</p>
-<p>If you want one of these seasonal shows, you must <strong>lock in your date now</strong>, waiting almost always means missing out.</p>
+<p>But here’s the truth: <strong>Winter dates disappear FAST.</strong> Schools and libraries book this show months in advance, and once the calendar fills… that’s it.</p>
+<p>If you want this seasonal show, you must <strong>lock in your date now</strong>, waiting almost always means missing out.</p>
 <h2><strong>Ready to reserve your spot?</strong></h2>
 <p>Reach out today and secure your show before the season sells out.</p>
 """
@@ -268,7 +268,7 @@ def winter_section(ec):
             break
         node = nxt
     h1.clear()
-    h1.append(BeautifulSoup("<strong>2026-27 WINTER Magic Shows, Extremely Limited Availability</strong>", "lxml").strong)
+    h1.append(BeautifulSoup("<strong>2026-27 WINTER Magic Show, Extremely Limited Availability</strong>", "lxml").strong)
     new = BeautifulSoup(f"<div>{WINTER_SECTION}</div>", "lxml").div
     for el in reversed(list(new.contents)):
         h1.insert_after(el.extract())
