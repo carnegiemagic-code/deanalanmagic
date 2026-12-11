@@ -240,14 +240,8 @@ def two_columns(ec, text_start, image_name):
 
 
 WINTER_SECTION = """
-<p>Your students deserve a seasonal show they’ll <em>never forget</em>, and this winter, I’m offering <strong>three blockbuster programs</strong>:</p>
-<ul>
-<li><strong>The North Pole Magic Show</strong></li>
-<li><strong>The Very Frozen Magic Show</strong></li>
-<li><strong>The Wizards Workshop</strong> (for school agers and after school groups)</li>
-</ul>
-<p>The North Pole Magic Show and The Very Frozen Magic Show are available in <strong>December, the school holiday weeks, and in January.</strong></p>
-<p>The Wizards Workshop is offered during <strong>the two weeks school is out in December</strong>, and it is a favorite with after school programs. Virginia groups can also book it in January.</p>
+<p>Your students deserve a seasonal show they’ll <em>never forget</em>, and this winter, I’m offering <strong>The Very Frozen Magic Show</strong>.</p>
+<p>The Very Frozen Magic Show is available in <strong>December, the school holiday weeks, and in January.</strong></p>
 <div class="video-wrap"><video controls playsinline preload="metadata" poster="video/very-frozen-magic-show-poster.jpg" style="width:100%;height:auto;display:block" aria-label="The Very Frozen Magic Show with Dean Alan the Magician"><source src="video/very-frozen-magic-show.mp4" type="video/mp4"/></video></div>
 <p>But here’s the truth: <strong>Winter dates disappear FAST.</strong> Schools and libraries book these shows months in advance, and once the calendar fills… that’s it.</p>
 <p>If you want one of these seasonal shows, you must <strong>lock in your date now</strong>, waiting almost always means missing out.</p>
